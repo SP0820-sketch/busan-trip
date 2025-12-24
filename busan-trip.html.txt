@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>釜山四天三夜自由行</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", Arial, sans-serif;
+      background: #f5f7fa;
+      line-height: 1.7;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(120deg, #1e90ff, #00c6ff);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.1em;
+    }
+    nav {
+      background: #ffffff;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      z-index: 100;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #1e90ff;
+      font-weight: bold;
+    }
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    section h2 {
+      border-left: 5px solid #1e90ff;
+      padding-left: 10px;
+      color: #1e90ff;
+    }
+    .day {
+      background: white;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      background: #222;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>釜山四天三夜自由行</h1>
+  <p>海景・美食・市場・慢遊一次滿足</p>
+</header>
+
+<nav>
+  <a href="#overview">行程總覽</a>
+  <a href="#day1">Day 1</a>
+  <a href="#day2">Day 2</a>
+  <a href="#day3">Day 3</a>
+  <a href="#day4">Day 4</a>
+  <a href="#tips">行前準備</a>
+</nav>
+
+<section id="overview">
+  <h2>行程總覽</h2>
+  <ul>
+    <li><strong>Day 1：</strong>海雲台・膠囊列車</li>
+    <li><strong>Day 2：</strong>甘川洞・松島天空步道</li>
+    <li><strong>Day 3：</strong>札嘎其・BIFF・購物</li>
+    <li><strong>Day 4：</strong>西面・回程</li>
+  </ul>
+</section>
+
+<section id="day1">
+  <h2>Day 1｜海雲台 × 膠囊列車</h2>
+  <div class="day">
+    <ul>
+      <li>抵達金海機場 → 市區</li>
+      <li>海雲台 Sky Capsule 膠囊列車</li>
+      <li>青沙浦海岸散步</li>
+      <li>海雲台市場晚餐</li>
+    </ul>
+  </div>
+</section>
+
+<section id="day2">
+  <h2>Day 2｜甘川洞 × 松島</h2>
+  <div class="day">
+    <ul>
+      <li>甘川文化村拍照</li>
+      <li>松島海上纜車</li>
+      <li>松島天空步道</li>
+      <li>南浦洞晚餐</li>
+    </ul>
+  </div>
+</section>
+
+<section id="day3">
+  <h2>Day 3｜札嘎其 × BIFF</h2>
+  <div class="day">
+    <ul>
+      <li>札嘎其魚市場吃海鮮</li>
+      <li>BIFF 廣場小吃</li>
+      <li>樂天百貨光復店</li>
+      <li>龍頭山公園夜景</li>
+    </ul>
+  </div>
+</section>
+
+<section id="day4">
+  <h2>Day 4｜西面 × 回程</h2>
+  <div class="day">
+    <ul>
+      <li>西面咖啡街</li>
+      <li>地下街購物</li>
+      <li>返回機場</li>
+    </ul>
+  </div>
+</section>
+
+<section id="tips">
+  <h2>行前準備小提醒</h2>
+  <ul>
+    <li>準備 T-money / Cashbee 交通卡</li>
+    <li>下載 Naver Map 或 Kakao Map</li>
+    <li>膠囊列車需提前預約</li>
+    <li>轉接頭為韓國圓孔</li>
+  </ul>
+</section>
+
+<footer>
+  © 2025 釜山四天三夜自由行｜個人旅遊規畫
+</footer>
+
+</body>
+</html>
